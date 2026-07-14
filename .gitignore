@@ -1,0 +1,19 @@
+# Local editor state
+.obsidian/workspace.json
+.obsidian/graph.json
+.obsidian/cache/
+
+# Credentials and machine-specific files
+.env
+.env.*
+*.local
+*.secret
+
+# Build and OS noise
+.DS_Store
+node_modules/
+dist/
+coverage/
+
+# Keep private source material out of a public tutorial repository
+raw/

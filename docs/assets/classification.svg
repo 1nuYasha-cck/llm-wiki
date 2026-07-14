@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">LLM Wiki 五层分类</title>
+  <desc id="desc">知识按照领域、子领域、知识对象、知识模块、具体内容五层分类。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbfcff"/><stop offset="1" stop-color="#edf2fa"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#203040" flood-opacity=".13"/></filter>
+    <style>
+      .title{font:700 28px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#17212b}
+      .head{font:700 18px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#17212b}
+      .body{font:400 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#405564}
+      .arrow{font:700 28px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#758596}
+    </style>
+  </defs>
+  <rect width="1200" height="420" rx="26" fill="url(#bg)"/>
+  <text x="70" y="64" class="title">五层分类：从主题走到可维护的具体内容</text>
+  <text x="70" y="94" class="body">标签适合搜索，五层分类适合导航、合并和长期扩展</text>
+  <g filter="url(#shadow)">
+    <rect x="70" y="150" width="180" height="130" rx="18" fill="#ffe4aa"/>
+    <rect x="285" y="150" width="180" height="130" rx="18" fill="#e9ddff"/>
+    <rect x="500" y="150" width="180" height="130" rx="18" fill="#d5f1e4"/>
+    <rect x="715" y="150" width="180" height="130" rx="18" fill="#d9eaff"/>
+    <rect x="930" y="150" width="200" height="130" rx="18" fill="#ffd8dd"/>
+  </g>
+  <text x="110" y="195" class="head">领域</text><text x="110" y="228" class="body">软件工程 / 读书</text><text x="110" y="253" class="body">研究 / 产品</text>
+  <text x="325" y="195" class="head">子领域</text><text x="325" y="228" class="body">开发流程</text><text x="325" y="253" class="body">工具与方法</text>
+  <text x="540" y="195" class="head">知识对象</text><text x="540" y="228" class="body">一个项目</text><text x="540" y="253" class="body">一个工具</text>
+  <text x="755" y="195" class="head">知识模块</text><text x="755" y="228" class="body">定义与边界</text><text x="755" y="253" class="body">流程 / 常见问题</text>
+  <text x="970" y="195" class="head">具体内容</text><text x="970" y="228" class="body">一个结论、参数</text><text x="970" y="253" class="body">一个待确认问题</text>
+  <text x="260" y="225" class="arrow">›</text><text x="475" y="225" class="arrow">›</text><text x="690" y="225" class="arrow">›</text><text x="905" y="225" class="arrow">›</text>
+  <rect x="210" y="330" width="780" height="42" rx="21" fill="#ffffff" opacity=".9"/>
+  <text x="320" y="357" class="body">例如：软件工程 → 开发流程 → 一个项目 → 常见问题 → 一个可验证结论</text>
+</svg>
