@@ -465,28 +465,6 @@ portal/
 
 离线门户的发布白名单应只包含允许公开的整理页，明确排除 `raw/`、来源页、凭据、本地路径和敏感日志。
 
-## 十二、上传 GitHub 前的最后一步
-
-审阅完成后，公开教程仓库只应包含：
-
-- 文章和配图。
-- 脱敏后的示例目录和规则片段。
-- 不含密钥的配置示例。
-- 公开可引用的参考链接。
-
-在确认没有暴露本地信息后，再执行：
-
-```bash
-git add README.md docs/assets .gitignore
-git diff --cached --check
-git commit -m "docs: add Codex Obsidian LLM Wiki guide"
-git branch -M main
-git remote add origin <your-github-repository-url>
-git push -u origin main
-```
-
-本次交付先停在本地草稿，不执行 `git remote add`、`git push` 或 GitHub 创建仓库。
-
 ## 参考资料
 
 - [Andrej Karpathy: LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
